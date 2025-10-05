@@ -1,0 +1,22 @@
+[18-Sep-2025 14:39:45 UTC] PHP Fatal error:  Uncaught PDOException: SQLSTATE[42S02]: Base table or view not found: 1146 Table 'zurihubc_Ultra Harvest.user_settings' doesn't exist in /home/zurihubc/ultraharvest.zurihub.co.ke/user/settings.php:143
+Stack trace:
+#0 /home/zurihubc/ultraharvest.zurihub.co.ke/user/settings.php(143): PDO->prepare('SELECT * FROM u...')
+#1 {main}
+  thrown in /home/zurihubc/ultraharvest.zurihub.co.ke/user/settings.php on line 143
+[20-Sep-2025 14:00:31 UTC] PHP Warning:  require_once(config/database.php): Failed to open stream: No such file or directory in /home/zurihubc/ultraharvest.zurihub.co.ke/user/help.php on line 2
+[20-Sep-2025 14:00:31 UTC] PHP Fatal error:  Uncaught Error: Failed opening required 'config/database.php' (include_path='.:/opt/cpanel/ea-php83/root/usr/share/pear') in /home/zurihubc/ultraharvest.zurihub.co.ke/user/help.php:2
+Stack trace:
+#0 {main}
+  thrown in /home/zurihubc/ultraharvest.zurihub.co.ke/user/help.php on line 2
+[04-Oct-2025 17:35:30 UTC] M-Pesa STK Push failed: Transaction ID 33, Amount: 100, Phone: 254758256440, Error: Invalid phone number format. Use 254XXXXXXXXX
+[04-Oct-2025 17:35:30 UTC] M-Pesa STK Push Failed - User: 2, Amount: 100, Phone: 254758256440, Error: Invalid phone number format. Use 254XXXXXXXXX
+[04-Oct-2025 17:36:34 UTC] M-Pesa STK Push failed: Transaction ID 34, Amount: 100, Phone: 254758256440, Error: Invalid phone number format. Use 254XXXXXXXXX
+[04-Oct-2025 17:36:34 UTC] M-Pesa STK Push Failed - User: 2, Amount: 100, Phone: 254758256440, Error: Invalid phone number format. Use 254XXXXXXXXX
+[04-Oct-2025 17:44:52 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/zurihubc/ultraharvest.zurihub.co.ke/config/database.php on line 39
+[04-Oct-2025 17:44:52 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/zurihubc/ultraharvest.zurihub.co.ke/user/deposit.php:20) in /home/zurihubc/ultraharvest.zurihub.co.ke/config/database.php on line 55
+[04-Oct-2025 17:44:57 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /home/zurihubc/ultraharvest.zurihub.co.ke/config/database.php on line 39
+[04-Oct-2025 17:44:57 UTC] PHP Warning:  Cannot modify header information - headers already sent by (output started at /home/zurihubc/ultraharvest.zurihub.co.ke/user/deposit.php:20) in /home/zurihubc/ultraharvest.zurihub.co.ke/config/database.php on line 55
+[04-Oct-2025 17:58:08 UTC] M-Pesa STK Push initiated: Transaction ID 35, Amount: 100, Phone: 254758256440, CheckoutRequestID: ws_CO_04102025205808661758256440
+[04-Oct-2025 18:30:54 UTC] M-Pesa STK Push initiated: Transaction ID 36, Amount: 100, Phone: 254741181207, CheckoutRequestID: ws_CO_04102025213055490741181207
+[05-Oct-2025 02:54:27 UTC] M-Pesa STK Push initiated: Transaction ID 37, Amount: 100, Phone: 254741181207, CheckoutRequestID: ws_CO_05102025055427069741181207
+[05-Oct-2025 02:55:00 UTC] M-Pesa STK Push initiated: Transaction ID 38, Amount: 100, Phone: 254741181207, CheckoutRequestID: ws_CO_05102025055500045741181207
